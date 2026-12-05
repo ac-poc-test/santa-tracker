@@ -80,7 +80,7 @@ const units = [
 <style>
   .countdown {
     position: absolute;
-    top: 40px;
+    bottom: 48px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 3;
@@ -155,9 +155,24 @@ const units = [
     color: #ffd54a;
     margin-left: 6px;
   }
+  /* Keep clear of the info card in the bottom-left corner. */
+  @media (max-width: 1600px) {
+    .countdown {
+      left: auto;
+      right: 56px;
+      transform: none;
+    }
+  }
+  @media (max-width: 1250px) {
+    .until {
+      display: none;
+    }
+  }
   @media (max-width: 900px) {
     .countdown {
-      top: auto;
+      right: auto;
+      left: 50%;
+      transform: translateX(-50%);
       bottom: 16px;
     }
     .unit strong {
