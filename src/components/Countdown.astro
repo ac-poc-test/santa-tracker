@@ -80,9 +80,8 @@ const units = [
 <style>
   .countdown {
     position: absolute;
-    top: 40px;
-    left: 50%;
-    transform: translateX(-50%);
+    bottom: 48px;
+    right: 56px;
     z-index: 3;
     display: flex;
     align-items: center;
@@ -155,16 +154,19 @@ const units = [
     color: #ffd54a;
     margin-left: 6px;
   }
-  @media (max-width: 900px) {
-    .countdown {
-      top: auto;
-      bottom: 16px;
-    }
+  @media (max-width: 1300px) {
     .unit strong {
       font-size: 1.4rem;
     }
     .until {
       display: none;
+    }
+  }
+  @media (max-width: 900px) {
+    .countdown {
+      bottom: 16px;
+      right: 50%;
+      transform: translateX(50%);
     }
   }
   @media (prefers-reduced-motion: reduce) {
