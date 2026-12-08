@@ -28,7 +28,6 @@ const map = mapPaths();
       <h1>Santa Tracker</h1>
       <p class="tagline">Following the sleigh through the darkest hours, one time zone at a time.</p>
     </header>
-    <Countdown />
 
     <main>
       <figure class="map">
@@ -133,6 +132,7 @@ const map = mapPaths();
         <p class="footnote">Santa only lands where it is night and only over land. The sun is chasing him westwards.</p>
       </aside>
     </main>
+    <Countdown />
 
     <script is:inline define:vars={{ initialTime: santa.time }}>
       const params = new URLSearchParams(location.search);
